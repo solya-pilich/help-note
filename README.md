@@ -66,7 +66,7 @@
 
 ```mermaid
 graph LR;
-untracked -- "git add" --> staged (+tracked);
+untracked -- "git add" --> staged;
 staged -- "Изменения" --> modified -- "git add" --> staged;
 staged -- "git commit" --> tracked;
 tracked -- "Изменения" --> modified -- "git add" --> staged;
